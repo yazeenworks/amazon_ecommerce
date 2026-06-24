@@ -1,4 +1,5 @@
-Amazon‑Style E‑commerce Revenue Dashboard
+#Amazon‑Style E‑commerce Revenue Dashboard 
+
 This project analyzes an e‑commerce sales dataset to identify key revenue drivers by product category, city, device, and payment method, and visualizes the results in an interactive Power BI dashboard. The goal is to help business stakeholders focus on high‑value segments and make data‑driven inventory and marketing decisions.
 
 Objectives
