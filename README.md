@@ -49,6 +49,9 @@ Open amazon_ecommerce.pbix in Power BI Desktop.
 Refresh data connections if needed and interact with the dashboard filters and visuals.
 
 Insights (Examples):
+  ## Dashboard Preview
+
+![E-commerce Revenue Dashboard](./images/dashboard-overview.png)
 Electronics emerges as the top‑revenue category, suggesting a strong focus area for promotions and inventory.
 
 Delhi shows the highest revenue among cities, supporting region‑specific marketing strategies.
